@@ -1,7 +1,41 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.1",
+  "version": "2.0.0",
   "patches": [
+    {
+      "name": "Brand search and followed feed",
+      "description": "Lets Vinted+ use the app's own connection for brand suggestions in the rule composer and for the followed brands feed. Vinted+ never signs in by itself and stores nothing from it.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "fr.vinted",
+          "name": "Vinted",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#007782",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "26.46.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
     {
       "name": "Filter home feed",
       "description": "Applies your Vinted+ hide rules to the home feed, and adds the home feed options: followed brands only, hide item rows, hide ads and promoted closets.",
@@ -105,8 +139,110 @@
       "options": []
     },
     {
+      "name": "Hide items you've opened",
+      "description": "Remembers items you open, on your phone only, so the \"Items you've opened\" filter can hide them. The filter is off until you turn it on.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "fr.vinted",
+          "name": "Vinted",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#007782",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "26.46.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Hide search ads",
       "description": "Lets the Ads and Promoted closets switches in Vinted+ settings remove the ad slots between search results.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "fr.vinted",
+          "name": "Vinted",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#007782",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "26.46.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Quick hide in item menu",
+      "description": "Adds \"Hide brand\" and \"Hide seller\" to the ⋮ menu on items. They add a hide rule for everywhere, with Undo.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "fr.vinted",
+          "name": "Vinted",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#007782",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "26.46.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Size lock",
+      "description": "Lets the Size lock switch in Vinted+ settings add the sizes from your last search with sizes to searches that have none. Off until you turn it on.",
       "default": true,
       "category": null,
       "compatiblePackages": [
@@ -173,8 +309,42 @@
       "options": []
     },
     {
+      "name": "Vinted+ button in profile",
+      "description": "Adds a Vinted+ button to your Profile tab that opens the Vinted+ settings. It can be turned off in the settings.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "fr.vinted",
+          "name": "Vinted",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#007782",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "26.46.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Vinted+ settings",
-      "description": "Adds the Vinted+ settings screen. Open it by long-pressing the Vinted app icon and choosing \"Vinted+ settings\". Required by every other Vinted+ patch.",
+      "description": "Adds the Vinted+ settings screen. Open it from the Vinted+ button on your Profile tab, or by long-pressing the Vinted app icon. Required by every other Vinted+ patch.",
       "default": true,
       "category": null,
       "compatiblePackages": [
