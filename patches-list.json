@@ -1,7 +1,41 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "patches": [
+    {
+      "name": "Alerts",
+      "description": "Lets you set up alerts in Vinted+ settings: new items for a search, a favourite that drops in price or sells, a followed brand listing something in your size. Nothing runs until you add an alert.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "fr.vinted",
+          "name": "Vinted",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#007782",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "26.46.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
     {
       "name": "Brand search and followed feed",
       "description": "Lets Vinted+ use the app's own connection for brand suggestions in the rule composer and for the followed brands feed. Vinted+ never signs in by itself and stores nothing from it.",
@@ -311,6 +345,74 @@
     {
       "name": "Vinted+ button in profile",
       "description": "Adds a Vinted+ button to your Profile tab that opens the Vinted+ settings. It can be turned off in the settings.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "fr.vinted",
+          "name": "Vinted",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#007782",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "26.46.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Vinted+ in search: chip",
+      "description": "Adds a Vinted+ chip to search results. It opens presets (no fast fashion, hide promoted, hide business sellers, only my sizes, hide items I've opened, your own) and brands, sellers and words to exclude from that search only. It can be turned off in the settings.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "fr.vinted",
+          "name": "Vinted",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#007782",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "26.46.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Vinted+ in search: filter screen",
+      "description": "Adds a Vinted+ section under Vinted's Filter screen: exclude brands, words and sellers, and presets, for the search it starts. Same filters as the chip.",
       "default": true,
       "category": null,
       "compatiblePackages": [
