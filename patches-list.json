@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "3.4.0",
+  "version": "4.0.0",
   "patches": [
     {
       "name": "Alerts",
@@ -345,6 +345,40 @@
     {
       "name": "Vinted+ in search: filter screen",
       "description": "Adds Vinted+ rows to Vinted's Filter screen: brand and seller lists, a text filter, hiding opened items with a history, and presets.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "fr.vinted",
+          "name": "Vinted",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#007782",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "26.46.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Vinted+ on Home: tabs",
+      "description": "Replaces the search bar on Home with Home, Brands and Sellers tabs. Brands shows the items of the brands in your presets.",
       "default": true,
       "category": null,
       "compatiblePackages": [
