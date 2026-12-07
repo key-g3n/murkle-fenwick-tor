@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "3.3.1",
+  "version": "3.4.0",
   "patches": [
     {
       "name": "Alerts",
@@ -37,8 +37,8 @@
       "options": []
     },
     {
-      "name": "Brand search and followed feed",
-      "description": "Lets Vinted+ use the app's own connection for brand suggestions in the rule composer and for the followed brands feed. Vinted+ never signs in by itself and stores nothing from it.",
+      "name": "Brand search and personalisation",
+      "description": "Lets Vinted+ use the app's own connection for brand suggestions, followed brands, your sizes and alerts. Vinted+ never signs in by itself and stores nothing from it.",
       "default": true,
       "category": null,
       "compatiblePackages": [
@@ -72,7 +72,7 @@
     },
     {
       "name": "Filter home feed",
-      "description": "Applies your Vinted+ hide rules to the home feed, and adds the home feed options: followed brands only, hide item rows, hide ads and promoted closets.",
+      "description": "Applies the Feed clean-up filters in Vinted+ settings to the home feed.",
       "default": true,
       "category": null,
       "compatiblePackages": [
@@ -106,7 +106,7 @@
     },
     {
       "name": "Filter search results",
-      "description": "Applies your Vinted+ hide rules to search results and category pages.",
+      "description": "Applies your Vinted+ filters to search results and category pages.",
       "default": true,
       "category": null,
       "compatiblePackages": [
@@ -140,7 +140,7 @@
     },
     {
       "name": "Filter similar items",
-      "description": "Applies your Vinted+ hide rules to the \"You may also like\" items under an item.",
+      "description": "Applies the Feed clean-up filters in Vinted+ settings to the \"You may also like\" items under an item.",
       "default": true,
       "category": null,
       "compatiblePackages": [
@@ -241,74 +241,6 @@
       "options": []
     },
     {
-      "name": "Quick hide in item menu",
-      "description": "Adds \"Hide brand\" and \"Hide seller\" to the ⋮ menu on items. They add a hide rule for everywhere, with Undo.",
-      "default": true,
-      "category": null,
-      "compatiblePackages": [
-        {
-          "packageName": "fr.vinted",
-          "name": "Vinted",
-          "description": null,
-          "apkFileType": "APKM",
-          "appIconColor": "#007782",
-          "signatures": null,
-          "formFactor": "MOBILE",
-          "targets": [
-            {
-              "version": null,
-              "versionCodes": null,
-              "isExperimental": true,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "26.46.0",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
-      "name": "Size lock",
-      "description": "Lets the Size lock switch in Vinted+ settings add the sizes from your last search with sizes to searches that have none. Off until you turn it on.",
-      "default": true,
-      "category": null,
-      "compatiblePackages": [
-        {
-          "packageName": "fr.vinted",
-          "name": "Vinted",
-          "description": null,
-          "apkFileType": "APKM",
-          "appIconColor": "#007782",
-          "signatures": null,
-          "formFactor": "MOBILE",
-          "targets": [
-            {
-              "version": null,
-              "versionCodes": null,
-              "isExperimental": true,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "26.46.0",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
       "name": "Vinted+ app drawer icon",
       "description": "Adds a separate \"Vinted+\" icon to your app drawer that opens the Vinted+ settings.",
       "default": true,
@@ -344,7 +276,7 @@
     },
     {
       "name": "Vinted+ button in profile",
-      "description": "Adds a Vinted+ button to your Profile tab that opens the Vinted+ settings. It can be turned off in the settings.",
+      "description": "Adds a Vinted+ button to your Profile tab that opens the Vinted+ settings.",
       "default": true,
       "category": null,
       "compatiblePackages": [
@@ -377,8 +309,8 @@
       "options": []
     },
     {
-      "name": "Vinted+ in search: chip",
-      "description": "Adds a Vinted+ chip to search results. It opens presets (no fast fashion, hide promoted, hide business sellers, only my sizes, hide items I've opened, your own) and brands, sellers and words to exclude from that search only. It can be turned off in the settings.",
+      "name": "Vinted+ in search: filter and preset row",
+      "description": "Replaces the quick filter chips on search results with a filter button, a sort button and your presets, and fills your Vinted sizes into searches.",
       "default": true,
       "category": null,
       "compatiblePackages": [
@@ -412,7 +344,7 @@
     },
     {
       "name": "Vinted+ in search: filter screen",
-      "description": "Adds a Vinted+ section under Vinted's Filter screen: exclude brands, words and sellers, and presets, for the search it starts. Same filters as the chip.",
+      "description": "Adds Vinted+ rows to Vinted's Filter screen: brand and seller lists, a text filter, hiding opened items with a history, and presets.",
       "default": true,
       "category": null,
       "compatiblePackages": [
