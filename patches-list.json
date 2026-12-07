@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "4.0.3",
+  "version": "4.0.4",
   "patches": [
     {
       "name": "Alerts",
@@ -209,6 +209,40 @@
     {
       "name": "Hide search ads",
       "description": "Lets the Ads and Promoted closets switches in Vinted+ settings remove the ad slots between search results.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "fr.vinted",
+          "name": "Vinted",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#007782",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "26.46.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Item card prices",
+      "description": "Draws both prices on Vinted's item cards in the same size, and applies the Vinted+ choice of which prices to show.",
       "default": true,
       "category": null,
       "compatiblePackages": [
