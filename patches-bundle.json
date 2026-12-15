@@ -1,7 +1,7 @@
 {
-    "created_at":  "2026-12-15T19:16:16",
-    "description":  "Test build 6.4.2 of Vinted+ patches. Not a finished product.",
-    "download_url":  "https://github.com/key-g3n/murkle-fenwick-tor/releases/download/v6.4.2/patches-6.4.2.mpp",
+    "created_at":  "2026-12-15T20:53:59",
+    "description":  "Test build 6.5.0 of Vinted+ patches. Not a finished product.",
+    "download_url":  "https://github.com/key-g3n/murkle-fenwick-tor/releases/download/v6.5.0/patches-6.5.0.mpp",
     "signature_download_url":  "",
-    "version":  "6.4.2"
+    "version":  "6.5.0"
 }
