@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "7.4.0",
+  "version": "7.4.1",
   "patches": [
     {
       "name": "Alerts",
@@ -25,7 +25,7 @@
               "description": null
             },
             {
-              "version": "26.46.0",
+              "version": "26.50.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -59,7 +59,7 @@
               "description": null
             },
             {
-              "version": "26.46.0",
+              "version": "26.50.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -93,7 +93,7 @@
               "description": null
             },
             {
-              "version": "26.46.0",
+              "version": "26.50.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -127,7 +127,7 @@
               "description": null
             },
             {
-              "version": "26.46.0",
+              "version": "26.50.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -161,7 +161,7 @@
               "description": null
             },
             {
-              "version": "26.46.0",
+              "version": "26.50.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -195,7 +195,7 @@
               "description": null
             },
             {
-              "version": "26.46.0",
+              "version": "26.50.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -229,7 +229,7 @@
               "description": null
             },
             {
-              "version": "26.46.0",
+              "version": "26.50.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -263,7 +263,7 @@
               "description": null
             },
             {
-              "version": "26.46.0",
+              "version": "26.50.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -297,7 +297,7 @@
               "description": null
             },
             {
-              "version": "26.46.0",
+              "version": "26.50.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -331,7 +331,7 @@
               "description": null
             },
             {
-              "version": "26.46.0",
+              "version": "26.50.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -365,7 +365,7 @@
               "description": null
             },
             {
-              "version": "26.46.0",
+              "version": "26.50.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -399,7 +399,7 @@
               "description": null
             },
             {
-              "version": "26.46.0",
+              "version": "26.50.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -433,7 +433,7 @@
               "description": null
             },
             {
-              "version": "26.46.0",
+              "version": "26.50.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -467,7 +467,7 @@
               "description": null
             },
             {
-              "version": "26.46.0",
+              "version": "26.50.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -501,7 +501,7 @@
               "description": null
             },
             {
-              "version": "26.46.0",
+              "version": "26.50.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -535,7 +535,7 @@
               "description": null
             },
             {
-              "version": "26.46.0",
+              "version": "26.50.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -569,7 +569,7 @@
               "description": null
             },
             {
-              "version": "26.46.0",
+              "version": "26.50.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
