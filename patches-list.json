@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "7.3.0",
+  "version": "7.4.0",
   "patches": [
     {
       "name": "Alerts",
@@ -39,6 +39,40 @@
     {
       "name": "Brand search and personalisation",
       "description": "Lets Vinted+ use the app's own connection for brand suggestions, followed brands, your sizes and alerts. Vinted+ never signs in by itself and stores nothing from it.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "fr.vinted",
+          "name": "Vinted",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#007782",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "26.46.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Browse opens your search",
+      "description": "Lets a tap on Browse go straight to the search page with one of your presets. Off until you choose it in the Vinted+ settings, under Top bars and Browse.",
       "default": true,
       "category": null,
       "compatiblePackages": [
@@ -243,6 +277,40 @@
     {
       "name": "Item card prices",
       "description": "Draws both prices on Vinted's item cards in the same size, and applies the Vinted+ choice of which prices to show.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "fr.vinted",
+          "name": "Vinted",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#007782",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "26.46.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Organised favourites",
+      "description": "Adds All and Organised to the Favourites page. Organised shows your favourites in containers by category.",
       "default": true,
       "category": null,
       "compatiblePackages": [
